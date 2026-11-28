@@ -1,17 +1,40 @@
 import './globals.css';
 import type { Metadata } from 'next';
+import { Playfair_Display, Plus_Jakarta_Sans, Inter } from 'next/font/google';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import ContactModal from '@/components/ContactModal';
 
+const playfair = Playfair_Display({
+  subsets: ['latin'],
+  weight: ['400', '500', '600', '700'],
+  style: ['normal', 'italic'],
+  variable: '--font-primary',
+  display: 'swap'
+});
+
+const jakarta = Plus_Jakarta_Sans({
+  subsets: ['latin'],
+  weight: ['400', '500', '600', '700'],
+  variable: '--font-subheading',
+  display: 'swap'
+});
+
+const inter = Inter({
+  subsets: ['latin'],
+  weight: ['400', '500', '600'],
+  variable: '--font-content',
+  display: 'swap'
+});
+
 export const metadata: Metadata = {
-  title: 'HBZ Studio — Monolithic Contemporary Architecture & Spatial Planning',
-  description: 'HBZ is a contemporary architectural practice focused on spatial presence, mineral permanence, and monolithic architectural design across commercial headquarters and private residences.',
-  keywords: ['Architecture Studio', 'Spatial Planning', 'Turnkey House Construction', 'Monolithic Architecture', 'Contemporary Design'],
-  authors: [{ name: 'HBZ Studio' }],
+  title: 'HBZ — Contemporary Architecture, Spatial Design & Construction',
+  description: 'HBZ is a contemporary architectural practice and turnkey construction studio across Calicut and Kannur, focused on spatial presence, mineral permanence, and enduring form.',
+  keywords: ['HBZ Constructions', 'Architecture Studio', 'Calicut', 'Kannur', 'Turnkey House Construction', 'Spatial Design'],
+  authors: [{ name: 'HBZ Constructions' }],
   openGraph: {
-    title: 'HBZ Studio — Architecture of Enduring Presence',
-    description: 'Contemporary architectural practice based in London, Tokyo, and Zurich.',
+    title: 'HBZ — Architecture of Silence & Turnkey Construction',
+    description: 'Contemporary architectural practice and residential turnkey construction across Calicut & Kannur.',
     type: 'website'
   }
 };
@@ -22,15 +45,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en">
-      <head>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link
-          href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
-          rel="stylesheet"
-        />
-      </head>
+    <html lang="en" className={`${playfair.variable} ${jakarta.variable} ${inter.variable}`}>
       <body>
         <Header />
         <main>{children}</main>

@@ -60,476 +60,155 @@ export const SAMPLE_LEADS = [
 
 export const SAMPLE_PROJECTS = [
   {
-    id: 'p1',
-    title: 'Palazzo Molteni Tokyo',
-    category: 'Architecture',
-    subCategory: 'Retail & Brand',
-    location: 'Tokyo, Japan',
-    year: '2024 — 2025',
-    area: '1,850 m²',
-    client: 'Molteni&C SpA',
-    materials: 'Cast Concrete, Bronzed Steel, Hand-crafted Ceramic Tile, Hinoki Cypress',
-    gridSpan: 'span-col-2',
-    heroRatio: '16:9',
-    summary: 'A flagship architectural presence in Minami-Aoyama balancing monumental mineral street frontage with contemplative Japanese courtyard gardens.',
-    body: 'The Palazzo Molteni Tokyo commission embodies an intentional dialog between European rationalism and Japanese spatial restraint. Standing three levels above a textured brick street plinth in Tokyo’s design district, the building presents calibrated monolithic concrete volumes punctuated by dark patinated bronze glazing mullions. Natural daylight filters deep into the interior through acoustic double-skin facades, illuminating custom millwork and tactile limestone exhibition galleries.',
-    image_url: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1800&h=1012&q=85',
-    images: [
+    "id": "p1",
+    "scheme_num": "01",
+    "title": "Joonaith Residence",
+    "client": "Joonaith",
+    "location": "Mayanad, Calicut",
+    "area": "3,300 Sqft",
+    "gia": "3,300 Sqft",
+    "architect": "Jk Architects Calicut",
+    "construction": "HBZ Constructions",
+    "typology": "Private Residence",
+    "status": "In Progress",
+    "year": "2026",
+    "brief": "3,300 Sqft residence at Mayanad, Calicut. Architect: Jk Architects Calicut. Construction: HBZ Constructions.",
+    "image_url": "/assets/projects/joonaith-render.jpg",
+    "plates": [
       {
-        url: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1800&h=1012&q=85',
-        title: 'Monolithic Facade & Civic Street Plinth',
-        ratio: '16/9',
-        orientation: 'landscape',
-        dims: '1800 × 1012 px'
+        "url": "/assets/projects/joonaith-render.jpg",
+        "title": "3D Elevation Render — Joonaith Residence (Mayanad, Calicut)",
+        "ratio": "16/9",
+        "orientation": "landscape",
+        "dims": "1920 × 1080 px"
       },
       {
-        url: 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1080&h=1440&q=85',
-        title: 'Triple-Height Light Shaft & Gallery Stair',
-        ratio: '3/4',
-        orientation: 'portrait',
-        dims: '1080 × 1440 px'
+        "url": "/assets/projects/joonaith-site-1.jpg",
+        "title": "Site Progress — Main Structural Elevation",
+        "ratio": "4/3",
+        "orientation": "landscape",
+        "dims": "1600 × 1200 px"
       },
       {
-        url: 'https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=1200&h=1200&q=85',
-        title: 'Bronzed Steel & Hand-Cast Concrete Joinery',
-        ratio: '1/1',
-        orientation: 'square',
-        dims: '1200 × 1200 px'
-      },
-      {
-        url: 'https://images.unsplash.com/photo-1503899036084-c55cdd92da26?auto=format&fit=crop&w=2100&h=900&q=85',
-        title: 'Inner Zen Courtyard & Water Reflection Mirror',
-        ratio: '21/9',
-        orientation: 'panoramic',
-        dims: '2100 × 900 px'
-      },
-      {
-        url: 'https://images.unsplash.com/photo-1600573472550-8090b5e0745e?auto=format&fit=crop&w=1200&h=1500&q=85',
-        title: 'Upper Floor Tea Lounge & Tatami Alcove',
-        ratio: '4/5',
-        orientation: 'portrait',
-        dims: '1200 × 1500 px'
+        "url": "/assets/projects/joonaith-site-2.jpg",
+        "title": "Site Progress — Stepped Cornice & Fascia Detailing",
+        "ratio": "3/4",
+        "orientation": "portrait",
+        "dims": "1200 × 1600 px"
       }
     ]
   },
   {
-    id: 'p2',
-    title: 'Meridian Commercial Campus',
-    category: 'Architecture',
-    subCategory: 'Offices & HQ',
-    location: 'London, UK',
-    year: '2023 — 2024',
-    area: '14,200 m²',
-    client: 'Legal & General Capital',
-    materials: 'Portland Stone, Exposed Post-Tensioned Concrete, Low-Iron Glazing',
-    gridSpan: 'span-standard',
-    heroRatio: '1:1',
-    summary: 'A 4-block headquarters campus centered on wellness, daylight infiltration, and fluid hybrid collaborative workspaces.',
-    body: 'Commissioned as a low-carbon workplace benchmark, the Meridian Campus integrates biophilic lightwells, active vertical circulation, and flexible structural grids that adapt to evolving programmatic demands over decades. The facade incorporates fluted Portland stone pillars that offer passive solar shading while establishing a timeless civic rhythm along the river frontage.',
-    image_url: 'https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1600&h=1067&q=85',
-    images: [
+    "id": "p2",
+    "scheme_num": "02",
+    "title": "Namsheel Residence",
+    "client": "Namsheel",
+    "location": "Velliparamb, Calicut",
+    "area": "4,300 Sqft",
+    "gia": "4,300 Sqft",
+    "architect": "Jaseera Jaleel - Space Define Architects",
+    "construction": "HBZ Constructions",
+    "typology": "Private Residence",
+    "status": "In Progress",
+    "year": "2026",
+    "brief": "4,300 Sqft residence at Velliparamb, Calicut. Architect: Jaseera Jaleel - Space Define Architects. Construction: HBZ Constructions.",
+    "image_url": "/assets/projects/namsheel-render.jpg",
+    "plates": [
       {
-        url: 'https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1600&h=1067&q=85',
-        title: 'River Thames Civic Frontage & Shaded Colonnade',
-        ratio: '3/2',
-        orientation: 'landscape',
-        dims: '1600 × 1067 px'
+        "url": "/assets/projects/namsheel-render.jpg",
+        "title": "3D Elevation Render — Namsheel Residence (Space Define Architects)",
+        "ratio": "16/9",
+        "orientation": "landscape",
+        "dims": "1920 × 1080 px"
       },
       {
-        url: 'https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=900&h=1350&q=85',
-        title: 'Glazed Central Atrium & Suspended Timber Bridges',
-        ratio: '2/3',
-        orientation: 'portrait',
-        dims: '900 × 1350 px'
-      },
-      {
-        url: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1920&h=1080&q=85',
-        title: 'Rooftop Biophilic Garden & London Skyline View',
-        ratio: '16/9',
-        orientation: 'landscape',
-        dims: '1920 × 1080 px'
-      },
-      {
-        url: 'https://images.unsplash.com/photo-1541888946425-d0fbb18086f6?auto=format&fit=crop&w=1100&h=1100&q=85',
-        title: 'Fluted Portland Stone Column Detail & Acoustic Shadow',
-        ratio: '1/1',
-        orientation: 'square',
-        dims: '1100 × 1100 px'
+        "url": "/assets/projects/namsheel-site.jpg",
+        "title": "Site Progress — Structural & Roof Framing",
+        "ratio": "4/3",
+        "orientation": "landscape",
+        "dims": "1600 × 1200 px"
       }
     ]
   },
   {
-    id: 'p3',
-    title: 'Cedar Hill Residences',
-    category: 'Architecture',
-    subCategory: 'Residential',
-    location: 'Zurich, Switzerland',
-    year: '2024',
-    area: '4,800 m²',
-    client: 'Alpine Living Consortium',
-    materials: 'Tactile Larch Screening, Monolithic Dolomite Concrete, Triple-Glazed Timber Frames',
-    gridSpan: 'span-row-2',
-    heroRatio: '3:4',
-    summary: '42-unit architectural residential enclave featuring integrated shared woodland courtyards and passive thermal mass.',
-    body: 'Cedar Hill harmonizes tactile timber screening with monolithic cast-concrete structural forms. Every residence frames panoramic alpine views while maintaining exceptional thermal mass and acoustic isolation. Interconnected courtyards harvest rainwater and provide communal garden sanctuaries buffered from the mountain winds.',
-    image_url: 'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1100&h=1466&q=85',
-    images: [
+    "id": "p3",
+    "scheme_num": "03",
+    "title": "Hamsa Ali Residence",
+    "client": "Hamsa Ali",
+    "location": "Nadapuram, Calicut",
+    "area": "9,000 Sqft",
+    "gia": "9,000 Sqft",
+    "architect": "Zenstudio Architecture Calicut",
+    "construction": "HBZ Constructions",
+    "typology": "Private Residence",
+    "status": "Featured",
+    "year": "2026",
+    "brief": "9,000 Sqft residence at Nadapuram, Calicut. Architect: Zenstudio Architecture Calicut. Construction: HBZ Constructions.",
+    "image_url": "/assets/projects/hamsa-ali-1.jpg",
+    "plates": [
       {
-        url: 'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1100&h=1466&q=85',
-        title: 'Terraced Alpine Cantilevers & Forest Canopy',
-        ratio: '3/4',
-        orientation: 'portrait',
-        dims: '1100 × 1466 px'
+        "url": "/assets/projects/hamsa-ali-1.jpg",
+        "title": "3D Render — Front Compound & Grand Facade",
+        "ratio": "16/9",
+        "orientation": "landscape",
+        "dims": "1920 × 1080 px"
       },
       {
-        url: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=1800&h=1012&q=85',
-        title: 'Great Room Living Space Framing Lake Zurich',
-        ratio: '16/9',
-        orientation: 'landscape',
-        dims: '1800 × 1012 px'
-      },
-      {
-        url: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&h=1200&q=85',
-        title: 'Tactile Swiss Larch Joinery & Granite Hearth',
-        ratio: '1/1',
-        orientation: 'square',
-        dims: '1200 × 1200 px'
-      },
-      {
-        url: 'https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=2000&h=850&q=85',
-        title: 'Shared Woodland Courtyard & Stone Pathway',
-        ratio: '21/9',
-        orientation: 'panoramic',
-        dims: '2000 × 850 px'
+        "url": "/assets/projects/hamsa-ali-2.jpg",
+        "title": "3D Render — Full Elevation & Columned Portico",
+        "ratio": "16/9",
+        "orientation": "landscape",
+        "dims": "1920 × 1080 px"
       }
     ]
   },
   {
-    id: 'p4',
-    title: 'Vauxhall Viaduct Interchange',
-    category: 'Architecture',
-    subCategory: 'Cultural & Civic',
-    location: 'London, UK',
-    year: '2022 — 2023',
-    area: '8,600 m²',
-    client: 'Transport for London & Civic Trust',
-    materials: 'Weathering Corten Steel, Recycled Basalt Cobble, Structural Glass',
-    gridSpan: 'span-wide',
-    heroRatio: '2:1',
-    summary: 'Civic structural refurbishment and public pedestrian connector revitalizing historical Victorian railway arches.',
-    body: 'A complex civil engineering scheme delivered over live transit lines. The intervention introduced slender weathering-steel cantilevers, illuminated public gathering pockets, and civic permeability beneath the rail viaduct without disruption to daily commuter transit schedules.',
-    image_url: 'https://images.unsplash.com/photo-1541888946425-d0fbb18086f6?auto=format&fit=crop&w=1800&h=900&q=85',
-    images: [
+    "id": "p4",
+    "scheme_num": "04",
+    "title": "Afsal Residence",
+    "client": "Afsal",
+    "location": "Thiruvannur, Calicut",
+    "area": "2,800 Sqft",
+    "gia": "2,800 Sqft",
+    "architect": "Zenstudio Architecture Calicut",
+    "construction": "HBZ Constructions",
+    "typology": "Private Residence",
+    "status": "Featured",
+    "year": "2026",
+    "brief": "2,800 Sqft residence at Thiruvannur, Calicut. Architect: Zenstudio Architecture Calicut. Construction: HBZ Constructions.",
+    "image_url": "/assets/projects/afsal-render.jpg",
+    "plates": [
       {
-        url: 'https://images.unsplash.com/photo-1541888946425-d0fbb18086f6?auto=format&fit=crop&w=1800&h=900&q=85',
-        title: 'Illuminated Victorian Arches & Corten Overpass',
-        ratio: '2/1',
-        orientation: 'panoramic',
-        dims: '1800 × 900 px'
-      },
-      {
-        url: 'https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1600&h=1200&q=85',
-        title: 'Public Amphitheater & Underpass Gathering Pockets',
-        ratio: '4/3',
-        orientation: 'landscape',
-        dims: '1600 × 1200 px'
-      },
-      {
-        url: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&h=1422&q=85',
-        title: 'Cantilevered Glass Light Chimney Shaft',
-        ratio: '9/16',
-        orientation: 'portrait',
-        dims: '800 × 1422 px'
-      },
-      {
-        url: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&h=1200&q=85',
-        title: 'Weathered Corten Rivet & Basalt Cobble Joint',
-        ratio: '1/1',
-        orientation: 'square',
-        dims: '1200 × 1200 px'
+        "url": "/assets/projects/afsal-render.jpg",
+        "title": "3D Elevation Render — Afsal Residence (Thiruvannur, Calicut)",
+        "ratio": "16/9",
+        "orientation": "landscape",
+        "dims": "1920 × 1080 px"
       }
     ]
   },
   {
-    id: 'p5',
-    title: 'The Tannery Adaptive Reuse',
-    category: 'Architecture',
-    subCategory: 'Renovation',
-    location: 'Antwerp, Belgium',
-    year: '2023',
-    area: '3,200 m²',
-    client: 'Stad Antwerpen & Creative Guild',
-    materials: 'Restored Flemish Brick, Cast Iron Columns, Blackened Steel, Belgian Bluestone',
-    gridSpan: 'span-standard',
-    heroRatio: '1:1',
-    summary: 'Transformation of a 19th-century industrial leather works into modern creative studios, exhibition halls, and archive galleries.',
-    body: 'Preserving patinated brickwork, cast-iron columns, and exposed timber trusses while inserting high-performance acoustic envelopes and concealed state-of-the-art climate infrastructure. The central atrium was converted into an open public auditorium connecting local artisans with visiting design researchers.',
-    image_url: 'https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1600&h=1200&q=85',
-    images: [
+    "id": "p5",
+    "scheme_num": "05",
+    "title": "Dr. Ahsan Residence",
+    "client": "Dr. Ahsan",
+    "location": "Kannur, Thazhe Chovva",
+    "area": "6,585 Sqft",
+    "gia": "6,585 Sqft",
+    "architect": "Zenstudio Architecture",
+    "construction": "HBZ Constructions",
+    "typology": "Private Residence",
+    "status": "Featured",
+    "year": "2026",
+    "brief": "6,585 Sqft residence at Kannur, Thazhe Chovva. Architect: Zenstudio Architecture. Construction: HBZ Constructions.",
+    "image_url": "/assets/projects/dr-ahsan-render.jpg",
+    "plates": [
       {
-        url: 'https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1600&h=1200&q=85',
-        title: 'Restored 19th-Century Industrial Brick Facade',
-        ratio: '4/3',
-        orientation: 'landscape',
-        dims: '1600 × 1200 px'
-      },
-      {
-        url: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1000&h=1333&q=85',
-        title: 'Double-Height Artist Loft & North Skylights',
-        ratio: '3/4',
-        orientation: 'portrait',
-        dims: '1000 × 1333 px'
-      },
-      {
-        url: 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&h=1200&q=85',
-        title: 'Patinated Cast Iron Column & Flemish Masonry Detail',
-        ratio: '1/1',
-        orientation: 'square',
-        dims: '1200 × 1200 px'
-      },
-      {
-        url: 'https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1920&h=1080&q=85',
-        title: 'Public Auditorium & Exhibition Mezzanine',
-        ratio: '16/9',
-        orientation: 'landscape',
-        dims: '1920 × 1080 px'
-      }
-    ]
-  },
-  {
-    id: 'p6',
-    title: 'Komorebi Tea Pavilion',
-    category: 'Architecture',
-    subCategory: 'Hospitality',
-    location: 'Kyoto, Japan',
-    year: '2024 — 2025',
-    area: '620 m²',
-    client: 'Private Foundation',
-    materials: 'Charred Cedar (Shou Sugi Ban), Washi Paper, Hand-hammered Copper, Slate',
-    gridSpan: 'span-hero',
-    heroRatio: '1:1',
-    summary: 'A quiet meditation retreat nestled in bamboo groves, designed to frame morning shadows and seasonal changes.',
-    body: 'Every joint was dry-fitted by master carpenters without nails. Slender charred cedar louvers filter the western sun, while water mirrors catch the sky and bounce soft light onto the hand-plastered earthen walls.',
-    image_url: 'https://images.unsplash.com/photo-1503899036084-c55cdd92da26?auto=format&fit=crop&w=1400&h=1400&q=85',
-    images: [
-      {
-        url: 'https://images.unsplash.com/photo-1503899036084-c55cdd92da26?auto=format&fit=crop&w=1400&h=1400&q=85',
-        title: 'Charred Cedar Screen Dissolving into Bamboo Forest',
-        ratio: '1/1',
-        orientation: 'square',
-        dims: '1400 × 1400 px'
-      },
-      {
-        url: 'https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1800&h=1012&q=85',
-        title: 'Water Mirror Reflecting Morning Mist & Copper Roof',
-        ratio: '16/9',
-        orientation: 'landscape',
-        dims: '1800 × 1012 px'
-      },
-      {
-        url: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&h=1350&q=85',
-        title: 'Traditional Tearoom Alcove with Washi Screens',
-        ratio: '2/3',
-        orientation: 'portrait',
-        dims: '900 × 1350 px'
-      },
-      {
-        url: 'https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=2100&h=900&q=85',
-        title: 'Stepping Stones Across Zen Garden Stream',
-        ratio: '21/9',
-        orientation: 'panoramic',
-        dims: '2100 × 900 px'
-      }
-    ]
-  },
-  {
-    id: 'p7',
-    title: 'Keizersgracht Canal House',
-    category: 'Interior',
-    subCategory: 'Residential',
-    location: 'Amsterdam, Netherlands',
-    year: '2023',
-    area: '780 m²',
-    client: 'Private Residence',
-    materials: 'French Smoked Oak, Calacatta Viola Marble, Raw Linen, Bronze Ironmongery',
-    gridSpan: 'span-row-2',
-    heroRatio: '3:4',
-    summary: 'A 17th-century canal palace completely restored into a serene, tactile contemporary private gallery home.',
-    body: 'The project reconciles strict monumental preservation guidelines with minimalist contemporary living. Heavy structural timber beams were preserved and left raw, paired with seamless micro-cement flooring, bespoke oak cabinetry, and integrated architectural lighting.',
-    image_url: 'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1050&h=1400&q=85',
-    images: [
-      {
-        url: 'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1050&h=1400&q=85',
-        title: 'Monumental 17th-Century Canal Facade & Windows',
-        ratio: '3/4',
-        orientation: 'portrait',
-        dims: '1050 × 1400 px'
-      },
-      {
-        url: 'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1800&h=1012&q=85',
-        title: 'Smoked Oak Salon with Exposed Raw Ceiling Beams',
-        ratio: '16/9',
-        orientation: 'landscape',
-        dims: '1800 × 1012 px'
-      },
-      {
-        url: 'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1200&h=1200&q=85',
-        title: 'Bookmatched Calacatta Viola Marble Island Detail',
-        ratio: '1/1',
-        orientation: 'square',
-        dims: '1200 × 1200 px'
-      },
-      {
-        url: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1100&h=1375&q=85',
-        title: 'Serene Garden-Facing Bedroom with Linen Drapery',
-        ratio: '4/5',
-        orientation: 'portrait',
-        dims: '1100 × 1375 px'
-      }
-    ]
-  },
-  {
-    id: 'p8',
-    title: 'Son Servera Stone Villa',
-    category: 'Architecture',
-    subCategory: 'Residential',
-    location: 'Mallorca, Spain',
-    year: '2024',
-    area: '1,100 m²',
-    client: 'Private Commission',
-    materials: 'Dry-Stacked Mares Stone, Lime Wash, Terrazzo, Weathered Teak',
-    gridSpan: 'span-col-2',
-    heroRatio: '16:9',
-    summary: 'An earthen stone residence carved into the Mediterranean hillside with seamless indoor-outdoor courtyards.',
-    body: 'Constructed using traditional dry-stacked limestone quarried on site. Thick thermal walls buffer intense summer heat, framing unhindered vistas of olive orchards and the Balearic Sea.',
-    image_url: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=1920&h=1080&q=85',
-    images: [
-      {
-        url: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=1920&h=1080&q=85',
-        title: 'Dry-Stone Cantilever Overlooking Mediterranean Sea',
-        ratio: '16/9',
-        orientation: 'landscape',
-        dims: '1920 × 1080 px'
-      },
-      {
-        url: 'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1000&h=1333&q=85',
-        title: 'Deep Portico with Mares Stone Pillars & Teak Pergola',
-        ratio: '3/4',
-        orientation: 'portrait',
-        dims: '1000 × 1333 px'
-      },
-      {
-        url: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&h=1200&q=85',
-        title: 'Chiseled Limestone & Lime Plaster Wall Texture',
-        ratio: '1/1',
-        orientation: 'square',
-        dims: '1200 × 1200 px'
-      },
-      {
-        url: 'https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=2000&h=850&q=85',
-        title: 'Seamless Basalt Water Edge Merging with Balearic Horizon',
-        ratio: '21/9',
-        orientation: 'panoramic',
-        dims: '2000 × 850 px'
-      }
-    ]
-  },
-  {
-    id: 'p9',
-    title: 'Neue National Galerie Pavilions',
-    category: 'Architecture',
-    subCategory: 'Cultural & Civic',
-    location: 'Berlin, Germany',
-    year: '2024 — 2025',
-    area: '5,400 m²',
-    client: 'Stiftung Preußischer Kulturbesitz',
-    materials: 'Structural Black Steel, Architectural Terrazzo, Acoustic Tension Fabric, Low-Iron Glass',
-    gridSpan: 'span-wide',
-    heroRatio: '2:1',
-    summary: 'A minimalist steel-and-glass civic pavilion complex dedicated to contemporary sculpture, natural light studies, and cultural performance.',
-    body: 'Conceived as an ethereal floating canopy of blackened structural steel, the pavilion hovers above an expansive open glass curtain. The interior achieves complete column-free spans, allowing monumental sculptures to converse directly with the Berlin sky. Underneath, a sunken granite plaza connects public educational ateliers with specialized climate-controlled archiving vaults.',
-    image_url: 'https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1920&h=960&q=85',
-    images: [
-      {
-        url: 'https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1920&h=960&q=85',
-        title: 'Crisp Floating Black Steel Roof Above Glass Enclosure',
-        ratio: '2/1',
-        orientation: 'panoramic',
-        dims: '1920 × 960 px'
-      },
-      {
-        url: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=960&h=1280&q=85',
-        title: 'Slender Cruciform Steel Columns & Geometric Coffers',
-        ratio: '3/4',
-        orientation: 'portrait',
-        dims: '960 × 1280 px'
-      },
-      {
-        url: 'https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1800&h=1012&q=85',
-        title: 'Vast Column-Free Sculpture Gallery in Daylight',
-        ratio: '16/9',
-        orientation: 'landscape',
-        dims: '1800 × 1012 px'
-      },
-      {
-        url: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&h=1200&q=85',
-        title: 'Hand-Poured Terrazzo Paver & Polished Granite Joint',
-        ratio: '1/1',
-        orientation: 'square',
-        dims: '1200 × 1200 px'
-      }
-    ]
-  },
-  {
-    id: 'p10',
-    title: 'Fjordlys Sanctuary',
-    category: 'Architecture',
-    subCategory: 'Hospitality',
-    location: 'Oslo, Norway',
-    year: '2024',
-    area: '1,450 m²',
-    client: 'Nordic Wilderness Trust',
-    materials: 'Charred Pine Shingles, Norwegian Granite, Triple-Insulated Nordic Glass, Raw Felt',
-    gridSpan: 'span-hero',
-    heroRatio: '1:1',
-    summary: 'A remote wilderness spa and research lodge perched above an icy Norwegian fjord, sculpted to blend into rocky topography.',
-    body: 'Fjordlys embodies extreme climatic adaptation through vernacular craftsmanship. Blackened pine shingles protect against maritime blizzards, while triple-glazed crystalline envelopes frame northern lights across the water. A central geothermal hearth heats thermal stone baths, cascading down granite terraces into the natural fjord edge.',
-    image_url: 'https://images.unsplash.com/photo-1510798831971-661eb04b3739?auto=format&fit=crop&w=1800&h=1012&q=85',
-    images: [
-      {
-        url: 'https://images.unsplash.com/photo-1510798831971-661eb04b3739?auto=format&fit=crop&w=1800&h=1012&q=85',
-        title: 'Blackened Pine Lodge Floating Over Snow-Covered Fjord',
-        ratio: '16/9',
-        orientation: 'landscape',
-        dims: '1800 × 1012 px'
-      },
-      {
-        url: 'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=850&h=1511&q=85',
-        title: 'Towering Hearth Chimney Rising Through Timber Roof',
-        ratio: '9/16',
-        orientation: 'portrait',
-        dims: '850 × 1511 px'
-      },
-      {
-        url: 'https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=1200&h=1200&q=85',
-        title: 'Chiseled Norwegian Granite & Hand-Cut Pine Shingles',
-        ratio: '1/1',
-        orientation: 'square',
-        dims: '1200 × 1200 px'
-      },
-      {
-        url: 'https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=2000&h=850&q=85',
-        title: 'Cantilevered Sauna Deck Overhanging Fjord Waters',
-        ratio: '21/9',
-        orientation: 'panoramic',
-        dims: '2000 × 850 px'
-      },
-      {
-        url: 'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1500&h=1125&q=85',
-        title: 'Sunken Fireside Lounge Wrapped in Wool Felt & Cedar',
-        ratio: '4/3',
-        orientation: 'landscape',
-        dims: '1500 × 1125 px'
+        "url": "/assets/projects/dr-ahsan-render.jpg",
+        "title": "3D Elevation Render — Dr. Ahsan Residence (Kannur, Thazhe Chovva)",
+        "ratio": "16/9",
+        "orientation": "landscape",
+        "dims": "1920 × 1080 px"
       }
     ]
   }

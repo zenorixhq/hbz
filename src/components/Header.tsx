@@ -145,20 +145,20 @@ export default function Header() {
               <div className="menu-lately-track">
                 <Link href="/project/p1" className="lately-card lately-card-1" onClick={() => setMenuOpen(false)}>
                   <div className="lately-card-meta">
-                    <span className="lately-tag">Behind the Build</span>
-                    <h4 className="lately-name">Palazzo Molteni Tokyo</h4>
+                    <span className="lately-tag">Mayanad, Calicut</span>
+                    <h4 className="lately-name">Joonaith Residence (3,300 Sqft)</h4>
                   </div>
                   <div className="lately-thumb-wrap">
-                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=400&q=80" alt="Palazzo Molteni Tokyo" loading="lazy" />
+                    <img src="/assets/projects/joonaith-render.jpg" alt="Joonaith Residence" loading="lazy" />
                   </div>
                 </Link>
                 <Link href="/project/p2" className="lately-card lately-card-2" onClick={() => setMenuOpen(false)}>
                   <div className="lately-card-meta">
-                    <span className="lately-tag">Monograph Dossier</span>
-                    <h4 className="lately-name">Meridian Campus London</h4>
+                    <span className="lately-tag">Velliparamb, Calicut</span>
+                    <h4 className="lately-name">Namsheel Residence (4,300 Sqft)</h4>
                   </div>
                   <div className="lately-thumb-wrap">
-                    <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=400&q=80" alt="Meridian Campus" loading="lazy" />
+                    <img src="/assets/projects/namsheel-render.jpg" alt="Namsheel Residence" loading="lazy" />
                   </div>
                 </Link>
                 <Link href="/calculator" className="lately-card lately-card-3" onClick={() => setMenuOpen(false)}>
@@ -167,7 +167,7 @@ export default function Header() {
                     <h4 className="lately-name">Turnkey Cost Modeler</h4>
                   </div>
                   <div className="lately-thumb-wrap">
-                    <img src="https://images.unsplash.com/photo-1600573472550-8090b5e0745e?auto=format&fit=crop&w=400&q=80" alt="Calculator" loading="lazy" />
+                    <img src="/assets/projects/afsal-render.jpg" alt="Calculator" loading="lazy" />
                   </div>
                 </Link>
               </div>

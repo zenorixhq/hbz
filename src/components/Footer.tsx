@@ -21,12 +21,13 @@ export default function Footer() {
 
           <div className="footer-nav-columns">
             <div className="footer-col">
-              <h4>Monographs</h4>
-              <Link href="/project/p1">Palazzo Molteni Tokyo</Link>
-              <Link href="/project/p2">Meridian Commercial Campus</Link>
-              <Link href="/project/p3">Cedar Hill Residences</Link>
-              <Link href="/project/p5">The Tannery Adaptive Reuse</Link>
-              <Link href="/projects" className="footer-view-all">All Selected Works &rarr;</Link>
+              <h4>Client Projects</h4>
+              <Link href="/project/p1">Joonaith — Mayanad</Link>
+              <Link href="/project/p2">Namsheel — Velliparamb</Link>
+              <Link href="/project/p3">Hamsa Ali — Nadapuram</Link>
+              <Link href="/project/p4">Afsal — Thiruvannur</Link>
+              <Link href="/project/p5">Dr. Ahsan — Kannur</Link>
+              <Link href="/projects" className="footer-view-all">All Client Projects &rarr;</Link>
             </div>
             <div className="footer-col">
               <h4>Expertise</h4>

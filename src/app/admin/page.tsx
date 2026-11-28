@@ -27,6 +27,46 @@ export default function AdminPage() {
   const [activeProjectForPlates, setActiveProjectForPlates] = useState<any | null>(null);
   const [newPlateUrl, setNewPlateUrl] = useState('');
   const [newPlateTitle, setNewPlateTitle] = useState('');
+  const [uploading, setUploading] = useState(false);
+  const [uploadStatus, setUploadStatus] = useState('');
+
+  const handleFileUpload = async (e: React.ChangeEvent<HTMLInputElement>) => {
+    const file = e.target.files?.[0];
+    if (!file) return;
+
+    setUploading(true);
+    setUploadStatus('Uploading to Cloudflare R2...');
+
+    const formData = new FormData();
+    formData.append('file', file);
+
+    try {
+      const res = await fetch('/api/upload', {
+        method: 'POST',
+        body: formData,
+      });
+      const data = await res.json();
+      if (data.success && data.url) {
+        setNewPlateUrl(data.url);
+        if (!newPlateTitle) {
+          setNewPlateTitle(file.name.replace(/\.[^/.]+$/, '').replace(/[-_]/g, ' '));
+        }
+        setUploadStatus(
+          data.provider === 'cloudflare-r2'
+            ? '✓ Stored in Cloudflare R2 (Unlimited Egress)'
+            : '✓ Loaded image preview'
+        );
+      } else {
+        alert(data.error || 'Upload failed');
+        setUploadStatus('');
+      }
+    } catch (err: any) {
+      alert('Upload error: ' + err.message);
+      setUploadStatus('');
+    } finally {
+      setUploading(false);
+    }
+  };
 
   useEffect(() => {
     setLeads(getStoredLeads());
@@ -396,13 +436,54 @@ export default function AdminPage() {
                   ))}
                 </div>
 
-                {/* Add Plate Input */}
-                <div style={{ background: 'var(--bg)', padding: '16px', borderRadius: 'var(--radius-sm)', border: '1px solid var(--border)' }}>
-                  <div style={{ fontSize: '12px', fontWeight: 600, marginBottom: '8px' }}>Add New Photography Plate</div>
+                {/* Add Plate Input & Cloudflare R2 Direct Upload */}
+                <div style={{ background: 'var(--bg)', padding: '18px', borderRadius: 'var(--radius-sm)', border: '1px solid var(--border)' }}>
+                  <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '10px' }}>
+                    <div style={{ fontSize: '12px', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.06em' }}>
+                      Add New Photography Plate
+                    </div>
+                    {uploadStatus && (
+                      <span style={{ fontSize: '11px', color: uploadStatus.includes('✓') ? '#2e7d32' : '#c3924e', fontWeight: 600 }}>
+                        {uploadStatus}
+                      </span>
+                    )}
+                  </div>
+
+                  {/* Direct File Picker (Uploads to Cloudflare R2) */}
+                  <div style={{ marginBottom: '12px', display: 'flex', alignItems: 'center', gap: '10px' }}>
+                    <label
+                      style={{
+                        display: 'inline-flex',
+                        alignItems: 'center',
+                        gap: '6px',
+                        background: '#ffffff',
+                        border: '1px solid var(--border)',
+                        padding: '6px 14px',
+                        borderRadius: 'var(--radius-full)',
+                        fontSize: '12px',
+                        fontWeight: 600,
+                        cursor: uploading ? 'not-allowed' : 'pointer',
+                        color: 'var(--text)'
+                      }}
+                    >
+                      <span>📁</span> <span>{uploading ? 'Uploading to R2...' : 'Choose File to Upload to R2'}</span>
+                      <input
+                        type="file"
+                        accept="image/*"
+                        onChange={handleFileUpload}
+                        disabled={uploading}
+                        style={{ display: 'none' }}
+                      />
+                    </label>
+                    <span style={{ fontSize: '11px', color: 'var(--text-muted)' }}>
+                      Supports high-res JPG, PNG, WebP (Stored on Cloudflare R2 with 0 egress cost)
+                    </span>
+                  </div>
+
                   <div style={{ display: 'flex', gap: '10px', flexWrap: 'wrap' }}>
                     <input
                       type="url"
-                      placeholder="Image URL (e.g. https://images.unsplash.com/...)"
+                      placeholder="Or paste direct image URL (e.g. https://...)"
                       value={newPlateUrl}
                       onChange={(e) => setNewPlateUrl(e.target.value)}
                       style={{ flex: 1, minWidth: '240px', padding: '8px 12px', fontSize: '13px' }}
@@ -417,6 +498,7 @@ export default function AdminPage() {
                     <button
                       onClick={handleAddPlate}
                       className="btn-talk"
+                      disabled={uploading || !newPlateUrl.trim()}
                       style={{ padding: '8px 18px', fontSize: '13px' }}
                     >
                       + Add Plate
