@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState } from 'react';
+import { Building2, Ruler, Landmark } from 'lucide-react';
 import TurnkeyCalculator from '@/components/TurnkeyCalculator';
 
 export default function CalculatorPage() {
@@ -26,25 +27,28 @@ export default function CalculatorPage() {
           type="button"
           className={`pill-btn ${activeTab === 'construction' ? 'active' : ''}`}
           onClick={() => setActiveTab('construction')}
-          style={{ padding: '10px 22px', fontSize: '13px', fontWeight: 600, display: 'inline-flex', alignItems: 'center', gap: '8px' }}
+          style={{ padding: '10px 20px', fontSize: '13px', fontWeight: 600, display: 'inline-flex', alignItems: 'center', gap: '8px' }}
         >
-          <span>🏗️</span> <span>01 / Turnkey House Construction Cost Estimator</span>
+          <Building2 size={16} strokeWidth={1.5} />
+          <span>01 / Turnkey House Construction Cost Estimator</span>
         </button>
         <button
           type="button"
           className={`pill-btn ${activeTab === 'flooring' ? 'active' : ''}`}
           onClick={() => setActiveTab('flooring')}
-          style={{ padding: '10px 22px', fontSize: '13px', fontWeight: 600, display: 'inline-flex', alignItems: 'center', gap: '8px' }}
+          style={{ padding: '10px 20px', fontSize: '13px', fontWeight: 600, display: 'inline-flex', alignItems: 'center', gap: '8px' }}
         >
-          <span>📐</span> <span>02 / Flooring &amp; Tile Estimator</span>
+          <Ruler size={16} strokeWidth={1.5} />
+          <span>02 / Flooring &amp; Tile Estimator</span>
         </button>
         <button
           type="button"
           className={`pill-btn ${activeTab === 'wall' ? 'active' : ''}`}
           onClick={() => setActiveTab('wall')}
-          style={{ padding: '10px 22px', fontSize: '13px', fontWeight: 600, display: 'inline-flex', alignItems: 'center', gap: '8px' }}
+          style={{ padding: '10px 20px', fontSize: '13px', fontWeight: 600, display: 'inline-flex', alignItems: 'center', gap: '8px' }}
         >
-          <span>🏛️</span> <span>03 / Wall Paneling &amp; Acoustic Cladding Estimator</span>
+          <Landmark size={16} strokeWidth={1.5} />
+          <span>03 / Wall Paneling &amp; Acoustic Cladding Estimator</span>
         </button>
       </div>
 
@@ -53,8 +57,10 @@ export default function CalculatorPage() {
 
       {/* Tab 2: Flooring & Tile */}
       {activeTab === 'flooring' && (
-        <div className="calc-card" style={{ padding: '36px', textAlign: 'center' }}>
-          <div style={{ fontSize: '36px', marginBottom: '12px' }}>📐</div>
+        <div className="calc-card" style={{ padding: '40px 24px', textAlign: 'center' }}>
+          <div style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', width: '44px', height: '44px', borderRadius: '10px', background: 'var(--bg)', border: '1px solid var(--border)', marginBottom: '16px', color: 'var(--text-muted)' }}>
+            <Ruler size={20} strokeWidth={1.5} />
+          </div>
           <h3 className="serif" style={{ fontSize: '24px', marginBottom: '10px' }}>Flooring &amp; Tile Material Estimator</h3>
           <p style={{ color: 'var(--text-muted)', maxWidth: '580px', margin: '0 auto 24px', fontSize: '14px', lineHeight: 1.6 }}>
             Calculate net room areas, wastage quotas (5% – 15%), and material unit pricing across Italian marble, porcelain slabs, hardwood parquet, and luxury vinyl.
@@ -74,8 +80,10 @@ export default function CalculatorPage() {
 
       {/* Tab 3: Wall Paneling & Acoustic Cladding */}
       {activeTab === 'wall' && (
-        <div className="calc-card" style={{ padding: '36px', textAlign: 'center' }}>
-          <div style={{ fontSize: '36px', marginBottom: '12px' }}>🏛️</div>
+        <div className="calc-card" style={{ padding: '40px 24px', textAlign: 'center' }}>
+          <div style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', width: '44px', height: '44px', borderRadius: '10px', background: 'var(--bg)', border: '1px solid var(--border)', marginBottom: '16px', color: 'var(--text-muted)' }}>
+            <Landmark size={20} strokeWidth={1.5} />
+          </div>
           <h3 className="serif" style={{ fontSize: '24px', marginBottom: '10px' }}>Wall Paneling &amp; Acoustic Cladding Estimator</h3>
           <p style={{ color: 'var(--text-muted)', maxWidth: '580px', margin: '0 auto 24px', fontSize: '14px', lineHeight: 1.6 }}>
             Model architectural partitions, fluted timber acoustic slats, microcement, and sintered stone veneers with precise aperture deductions.

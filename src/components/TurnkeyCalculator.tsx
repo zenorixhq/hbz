@@ -2,6 +2,18 @@
 
 import React, { useState, useEffect } from 'react';
 import {
+  ShieldCheck,
+  Lock,
+  MapPin,
+  Ruler,
+  Building2,
+  Car,
+  Wallet,
+  Printer,
+  Pencil,
+  Check
+} from 'lucide-react';
+import {
   HOUSE_CITY_CONFIG,
   HOUSE_PACKAGES,
   HOUSE_CURRENCY_RATES
@@ -394,10 +406,13 @@ export default function TurnkeyCalculator() {
                       <div className="pkg-price-val">{currency}{pkgRate.toLocaleString()}</div>
                       <div className="pkg-price-unit">/ sq.ft</div>
                     </div>
-                    <div className="pkg-warranty-pill">🛡️ {p.warranty}</div>
+                    <div className="pkg-warranty-pill" style={{ display: 'inline-flex', alignItems: 'center', gap: '5px' }}>
+                      <ShieldCheck size={13} strokeWidth={1.5} />
+                      <span>{p.warranty}</span>
+                    </div>
                     <ul className="pkg-features">
                       {p.features.map((f: string, idx: number) => (
-                        <li key={idx}><span className="chk">✓</span> <span>{f}</span></li>
+                        <li key={idx}><span className="chk"><Check size={13} strokeWidth={1.5} /></span> <span>{f}</span></li>
                       ))}
                     </ul>
                   </div>
@@ -454,13 +469,13 @@ export default function TurnkeyCalculator() {
               <div style={{ fontWeight: 600, color: 'var(--text)', marginBottom: '6px', fontSize: '11px', textTransform: 'uppercase', letterSpacing: '0.06em' }}>
                 What is Included:
               </div>
-              <div style={{ display: 'grid', gridTemplateColumns: '1fr', gap: '4px' }}>
-                <div>✓ Full Civil Substructure, Footings &amp; RCC Frame</div>
-                <div>✓ AAC / Solid Block Masonry &amp; Internal Plastering</div>
-                <div>✓ Complete Flooring ({pkg.flooring.split('(')[0]})</div>
-                <div>✓ Branded Concealed Plumbing &amp; Electricals</div>
-                <div>✓ Premium Doors, 3-Track Windows &amp; Weatherproof Paint</div>
-                <div>✓ Dedicated Site Supervision &amp; {pkg.warranty}</div>
+              <div style={{ display: 'grid', gridTemplateColumns: '1fr', gap: '6px' }}>
+                <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}><Check size={14} strokeWidth={1.5} /> <span>Full Civil Substructure, Footings &amp; RCC Frame</span></div>
+                <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}><Check size={14} strokeWidth={1.5} /> <span>AAC / Solid Block Masonry &amp; Internal Plastering</span></div>
+                <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}><Check size={14} strokeWidth={1.5} /> <span>Complete Flooring ({pkg.flooring.split('(')[0]})</span></div>
+                <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}><Check size={14} strokeWidth={1.5} /> <span>Branded Concealed Plumbing &amp; Electricals</span></div>
+                <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}><Check size={14} strokeWidth={1.5} /> <span>Premium Doors, 3-Track Windows &amp; Weatherproof Paint</span></div>
+                <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}><Check size={14} strokeWidth={1.5} /> <span>Dedicated Site Supervision &amp; {pkg.warranty}</span></div>
               </div>
             </div>
 
@@ -471,9 +486,9 @@ export default function TurnkeyCalculator() {
               onClick={handleCalculateClick}
               style={{
                 width: '100%',
-                padding: '18px 24px',
+                padding: '16px 24px',
                 fontSize: '15px',
-                fontWeight: 700,
+                fontWeight: 600,
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
@@ -483,15 +498,15 @@ export default function TurnkeyCalculator() {
                 border: 'none',
                 borderRadius: 'var(--radius-sm)',
                 cursor: 'pointer',
-                boxShadow: '0 6px 20px rgba(195,146,78,0.28)',
-                transition: 'all 0.2s ease'
+                transition: 'background-color 0.2s ease'
               }}
             >
               <span>Calculate &amp; View Full Breakdown</span>
               <span style={{ fontSize: '18px' }}>&rarr;</span>
             </button>
             <div style={{ fontSize: '11px', color: 'var(--text-muted)', textAlign: 'center', marginTop: '12px', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '6px' }}>
-              <span>🔒</span> <span>Click to unlock complete line-by-line BOQ bifurcation &amp; schedule</span>
+              <Lock size={13} strokeWidth={1.5} />
+              <span>Click to view complete line-by-line BOQ bifurcation &amp; schedule</span>
             </div>
           </div>
         </div>
@@ -510,11 +525,11 @@ export default function TurnkeyCalculator() {
 
           <div className="gate-summary-capsule">
             <div style={{ fontWeight: 600, color: 'var(--text)' }}>Selected Project:</div>
-            <div>📍 <strong>{city.name}</strong></div>
-            <div>📐 <strong>{builtUp.toLocaleString()} sq.ft</strong> ({floors === 1 ? 'Ground Only' : `G+${floors - 1}`})</div>
-            <div>🏛️ <strong>{pkg.name}</strong> ({currency}{effectiveRate.toLocaleString()}/sq.ft)</div>
-            <div>🚗 <strong>{parkingBays} Car Bay(s)</strong></div>
-            <div>💰 Est: <strong style={{ color: 'var(--accent-gold)' }}>{currency}{totalCost.toLocaleString()}</strong></div>
+            <div style={{ display: 'inline-flex', alignItems: 'center', gap: '5px' }}><MapPin size={14} strokeWidth={1.5} /> <strong>{city.name}</strong></div>
+            <div style={{ display: 'inline-flex', alignItems: 'center', gap: '5px' }}><Ruler size={14} strokeWidth={1.5} /> <strong>{builtUp.toLocaleString()} sq.ft</strong> ({floors === 1 ? 'Ground Only' : `G+${floors - 1}`})</div>
+            <div style={{ display: 'inline-flex', alignItems: 'center', gap: '5px' }}><Building2 size={14} strokeWidth={1.5} /> <strong>{pkg.name}</strong> ({currency}{effectiveRate.toLocaleString()}/sq.ft)</div>
+            <div style={{ display: 'inline-flex', alignItems: 'center', gap: '5px' }}><Car size={14} strokeWidth={1.5} /> <strong>{parkingBays} Car Bay(s)</strong></div>
+            <div style={{ display: 'inline-flex', alignItems: 'center', gap: '5px' }}><Wallet size={14} strokeWidth={1.5} /> Est: <strong style={{ color: 'var(--accent-gold)' }}>{currency}{totalCost.toLocaleString()}</strong></div>
           </div>
 
           <form onSubmit={handleLeadSubmit}>
@@ -524,7 +539,7 @@ export default function TurnkeyCalculator() {
                 <input
                   type="text"
                   required
-                  placeholder="e.g. Rahul Sharma / Sarah Jenkins"
+                  placeholder="e.g. Joonaith K."
                   value={clientName}
                   onChange={(e) => setClientName(e.target.value)}
                 />
@@ -534,7 +549,7 @@ export default function TurnkeyCalculator() {
                 <input
                   type="tel"
                   required
-                  placeholder="e.g. +91 98765 43210"
+                  placeholder="e.g. +91 70129 55484"
                   value={clientPhone}
                   onChange={(e) => setClientPhone(e.target.value)}
                 />
@@ -630,15 +645,16 @@ export default function TurnkeyCalculator() {
           {/* Verification Success Notice */}
           <div style={{ background: '#e7f2e8', border: '1px solid #c8e0ca', color: '#27592a', borderRadius: 'var(--radius-sm)', padding: '14px 20px', display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '24px', flexWrap: 'wrap', gap: '10px' }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: '10px', fontSize: '13px', fontWeight: 600 }}>
-              <span style={{ fontSize: '18px' }}>✓</span>
-              <span>Turnkey Construction BOQ Breakdown Unlocked for {clientName || 'Client'}. Inquiry registered with HBZ Studio Directors.</span>
+              <Check size={16} strokeWidth={1.5} />
+              <span>Turnkey Construction BOQ Breakdown Ready for {clientName || 'Client'}. Inquiry registered with HBZ Studio Directors.</span>
             </div>
             <button
               onClick={() => setStep('config')}
               className="pill-btn"
-              style={{ background: '#ffffff', borderColor: '#c8e0ca', color: '#27592a', fontSize: '11px', fontWeight: 600 }}
+              style={{ background: '#ffffff', borderColor: '#c8e0ca', color: '#27592a', fontSize: '11px', fontWeight: 600, display: 'inline-flex', alignItems: 'center', gap: '5px' }}
             >
-              ✏️ Edit Parameters
+              <Pencil size={12} strokeWidth={1.5} />
+              <span>Edit Parameters</span>
             </button>
           </div>
 
@@ -800,7 +816,8 @@ export default function TurnkeyCalculator() {
                 className="btn-secondary"
                 style={{ padding: '14px 20px', fontSize: '13px', display: 'inline-flex', alignItems: 'center', gap: '8px' }}
               >
-                <span>🖨️</span> <span>Print / Save PDF Quotation</span>
+                <Printer size={16} strokeWidth={1.5} />
+                <span>Print / Save PDF Quotation</span>
               </button>
               <button
                 type="button"
@@ -808,7 +825,8 @@ export default function TurnkeyCalculator() {
                 className="btn-secondary"
                 style={{ padding: '14px 20px', fontSize: '13px', display: 'inline-flex', alignItems: 'center', gap: '8px' }}
               >
-                <span>✏️</span> <span>Adjust Project Parameters</span>
+                <Pencil size={16} strokeWidth={1.5} />
+                <span>Adjust Project Parameters</span>
               </button>
             </div>
             <div>

@@ -631,8 +631,8 @@ export default function HomePage() {
         <div className="thirdway-cta-bg-wrap">
           <img
             className="thirdway-cta-img"
-            src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=2400&q=85"
-            alt="HBZ Architectural Interior - Conference & Meeting Space"
+            src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=2400&q=85"
+            alt="HBZ Architectural Interior - Minimalist Living & Timber Space"
           />
           <div className="thirdway-cta-overlay"></div>
         </div>

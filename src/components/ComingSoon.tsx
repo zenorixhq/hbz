@@ -2,6 +2,7 @@
 
 import React, { useState } from 'react';
 import Link from 'next/link';
+import { Check } from 'lucide-react';
 import { recordNewLead } from '@/lib/store';
 
 export default function ComingSoon() {
@@ -105,7 +106,9 @@ export default function ComingSoon() {
         >
           {submitted ? (
             <div style={{ textAlign: 'center', padding: '16px 0' }}>
-              <div style={{ fontSize: '32px', marginBottom: '10px' }}>✓</div>
+              <div style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', width: '40px', height: '40px', borderRadius: '50%', background: 'var(--bg)', border: '1px solid var(--border)', marginBottom: '12px', color: '#2e7d32' }}>
+                <Check size={18} strokeWidth={1.5} />
+              </div>
               <h3 className="serif" style={{ fontSize: '22px', margin: '0 0 8px' }}>
                 Thank You. We&apos;ll Be in Touch.
               </h3>
@@ -152,7 +155,7 @@ export default function ComingSoon() {
                   <input
                     type="tel"
                     required
-                    placeholder="e.g. +91 98765 43210"
+                    placeholder="e.g. +91 70129 55484"
                     value={phone}
                     onChange={(e) => setPhone(e.target.value)}
                   />

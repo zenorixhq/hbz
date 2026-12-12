@@ -2,6 +2,7 @@
 
 import React from 'react';
 import Link from 'next/link';
+import { MapPin, Phone } from 'lucide-react';
 
 export default function Footer() {
   const openContact = () => {
@@ -16,10 +17,10 @@ export default function Footer() {
         <div className="footer-top-row">
           <div className="footer-brand-block">
             <div className="footer-brand-logo">HBZ<span className="tagline">STUDIO</span></div>
-            <p className="footer-brand-mission">Spatial practice crafting commercial headquarters, residential living, and architecture of enduring presence.</p>
+            <p className="footer-brand-mission">Architectural practice and turnkey residential construction studio rooted in Calicut and Kannur.</p>
           </div>
 
-          <div className="footer-nav-columns">
+          <div className="footer-nav-columns" style={{ gridTemplateColumns: 'repeat(2, minmax(160px, 1fr))' }}>
             <div className="footer-col">
               <h4>Client Projects</h4>
               <Link href="/project/p1">Joonaith — Mayanad</Link>
@@ -30,30 +31,38 @@ export default function Footer() {
               <Link href="/projects" className="footer-view-all">All Client Projects &rarr;</Link>
             </div>
             <div className="footer-col">
-              <h4>Expertise</h4>
-              <Link href="/projects">Workplace Strategy</Link>
-              <Link href="/projects">Cat A / Cat B Fit-Out</Link>
-              <Link href="/calculator">Turnkey Construction Estimator</Link>
-              <Link href="/calculator">Spatial Cost Modeling</Link>
-              <Link href="/journal">Architectural Research</Link>
-            </div>
-            <div className="footer-col">
-              <h4>Ateliers</h4>
-              <p>London: 42 Clerkenwell Close</p>
-              <p>Tokyo: Minami-Aoyama 5-Chome</p>
-              <p>Zurich: Seestrasse 104</p>
-              <a href="mailto:hello@hbz.studio" className="footer-email">hello@hbz.studio</a>
+              <h4>Practice &amp; Contact</h4>
+              <Link href="/projects">Built Residences</Link>
+              <Link href="/calculator">Turnkey Cost Estimator</Link>
+              <Link href="/journal">Field Monographs</Link>
+              <a
+                href="https://maps.app.goo.gl/gpvH6RVNTGcempHV6?g_st=am"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="footer-email"
+                style={{ display: 'inline-flex', alignItems: 'center', gap: '6px', marginTop: '6px' }}
+              >
+                <MapPin size={14} strokeWidth={1.5} />
+                <span>Adams Square, Kozhikode</span>
+              </a>
+              <a
+                href="tel:+917012955484"
+                className="footer-email"
+                style={{ display: 'inline-flex', alignItems: 'center', gap: '6px' }}
+              >
+                <Phone size={14} strokeWidth={1.5} />
+                <span>+91 70129 55484</span>
+              </a>
             </div>
           </div>
         </div>
 
         <div className="footer-bottom-row">
-          <div className="footer-copy">&copy; {new Date().getFullYear()} HBZ Architectural Studio Ltd. All rights reserved.</div>
+          <div className="footer-copy">&copy; {new Date().getFullYear()} HBZ Constructions. All rights reserved.</div>
           <div className="footer-links">
             <button onClick={openContact} className="btn-link" style={{ background: 'none', border: 'none', color: 'inherit', cursor: 'pointer' }}>
               Direct Studio Inquiry
             </button>
-            <Link href="/admin">CMS Portal</Link>
           </div>
         </div>
       </div>

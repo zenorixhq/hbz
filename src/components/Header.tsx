@@ -61,7 +61,6 @@ export default function Header() {
             <Link href="/projects" className={pathname?.startsWith('/projects') ? 'active' : ''}>Projects</Link>
             <Link href="/calculator" className={pathname === '/calculator' ? 'active' : ''}>Calculator</Link>
             <Link href="/journal" className={pathname?.startsWith('/journal') ? 'active' : ''}>Journal</Link>
-            <Link href="/admin" className={pathname === '/admin' ? 'active' : ''}>CMS Admin</Link>
           </nav>
 
           {/* Thirdway Signature Menu Button (Icon Only - No Text) */}
@@ -130,10 +129,6 @@ export default function Header() {
                 <span className="nav-hover-arrow">&rarr;</span>
                 <span className="nav-item-text">Monographs &amp; Journal</span>
               </Link>
-              <Link href="/admin" className="editorial-nav-item" onClick={() => setMenuOpen(false)}>
-                <span className="nav-hover-arrow">&rarr;</span>
-                <span className="nav-item-text">CMS Admin</span>
-              </Link>
             </nav>
 
             {/* Lately at HBZ Cards */}
@@ -177,12 +172,19 @@ export default function Header() {
             <div className="menu-contact-footer">
               <div className="menu-footer-meta">
                 <div className="footer-meta-block">
-                  <span className="f-label">Studio Inquiries</span>
-                  <a href="mailto:hello@hbz.studio" className="f-link">hello@hbz.studio</a>
+                  <span className="f-label">Direct Line</span>
+                  <a href="tel:+917012955484" className="f-link">+91 70129 55484</a>
                 </div>
                 <div className="footer-meta-block">
-                  <span className="f-label">Atelier</span>
-                  <span className="f-text">London &bull; Tokyo &bull; Zurich</span>
+                  <span className="f-label">Studio Location</span>
+                  <a
+                    href="https://maps.app.goo.gl/gpvH6RVNTGcempHV6?g_st=am"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="f-link"
+                  >
+                    Adams Square, Panniyankara, Kozhikode &rarr;
+                  </a>
                 </div>
               </div>
               <button className="btn-talk" onClick={() => { setMenuOpen(false); openContact(); }}>

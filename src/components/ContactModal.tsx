@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState, useEffect } from 'react';
+import { Check, MapPin, Phone } from 'lucide-react';
 import { recordNewLead } from '@/lib/store';
 
 export default function ContactModal() {
@@ -99,7 +100,9 @@ export default function ContactModal() {
 
         {submitted ? (
           <div style={{ padding: '32px 16px', textAlign: 'center' }}>
-            <div style={{ fontSize: '32px', marginBottom: '12px' }}>✓</div>
+            <div style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', width: '44px', height: '44px', borderRadius: '50%', background: 'var(--bg)', border: '1px solid var(--border)', marginBottom: '12px', color: '#2e7d32' }}>
+              <Check size={20} strokeWidth={1.5} />
+            </div>
             <h4 style={{ fontFamily: 'var(--font-serif)', fontSize: '20px', marginBottom: '8px' }}>Inquiry Received</h4>
             <p style={{ fontSize: '13px', color: 'var(--text-muted)' }}>
               Thank you, {name}. A senior director will review your brief and contact you shortly.
@@ -112,7 +115,7 @@ export default function ContactModal() {
               <input
                 type="text"
                 required
-                placeholder="e.g. Eleanor Vance"
+                placeholder="e.g. Joonaith K."
                 value={name}
                 onChange={(e) => setName(e.target.value)}
                 style={{ width: '100%', padding: '10px 14px', border: '1px solid var(--border)', borderRadius: 'var(--radius-sm)', background: 'var(--bg)', fontSize: '14px' }}
@@ -124,7 +127,7 @@ export default function ContactModal() {
               <input
                 type="text"
                 required
-                placeholder="e.g. +44 7911 123456 or eleanor@company.com"
+                placeholder="e.g. +91 70129 55484"
                 value={phone}
                 onChange={(e) => setPhone(e.target.value)}
                 style={{ width: '100%', padding: '10px 14px', border: '1px solid var(--border)', borderRadius: 'var(--radius-sm)', background: 'var(--bg)', fontSize: '14px' }}
@@ -169,6 +172,22 @@ export default function ContactModal() {
                   </svg>
                 </span>
               </button>
+            </div>
+
+            <div style={{ marginTop: '20px', paddingTop: '14px', borderTop: '1px solid var(--border)', display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '10px', fontSize: '12px', color: 'var(--text-muted)' }}>
+              <a href="tel:+917012955484" style={{ display: 'inline-flex', alignItems: 'center', gap: '6px', color: 'var(--text)', textDecoration: 'none', fontWeight: 500 }}>
+                <Phone size={14} strokeWidth={1.5} />
+                <span>+91 70129 55484</span>
+              </a>
+              <a
+                href="https://maps.app.goo.gl/gpvH6RVNTGcempHV6?g_st=am"
+                target="_blank"
+                rel="noopener noreferrer"
+                style={{ display: 'inline-flex', alignItems: 'center', gap: '6px', color: 'var(--text-muted)', textDecoration: 'none' }}
+              >
+                <MapPin size={14} strokeWidth={1.5} />
+                <span>Adams Square, Kozhikode</span>
+              </a>
             </div>
           </form>
         )}
